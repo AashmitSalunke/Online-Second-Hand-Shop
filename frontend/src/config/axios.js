@@ -1,3 +1,6 @@
-import axios from 'axios'
+import axios from "axios";
 
-export const axiosi=axios.create({withCredentials:true,baseURL:process.env.REACT_APP_BASE_URL})
+export const axiosi = axios.create({
+  baseURL: "http://localhost:8000", // ✅ hardcoded backend URL
+  withCredentials: true,
+});
